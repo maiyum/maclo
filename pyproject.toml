@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "maclo"
+version = "1.0.0"
+description = "Convert legacy Word documents (.doc/.dot/.wps/.rtf/.odt) to .docx on macOS via LibreOffice"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "maclo contributors"}]
+keywords = ["libreoffice", "doc", "docx", "macos", "converter", "word", "headless"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Office/Business",
+    "Topic :: Utilities",
+]
+requires-python = ">=3.9"
+
+[project.urls]
+Homepage = "https://github.com/maiyum/maclo"
+Repository = "https://github.com/maiyum/maclo"
+Issues = "https://github.com/maiyum/maclo/issues"
+
+[project.scripts]
+maclo = "maclo:_main"
+
+[tool.setuptools.py-modules]
+maclo = "maclo"
